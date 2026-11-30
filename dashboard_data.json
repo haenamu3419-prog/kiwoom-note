@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-01 05:06 KST",
+  "updated": "2026-12-01 08:58 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.24,
-      "prev": 5.3
+      "cur": 5.33,
+      "prev": 5.24
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 4.85,
-      "prev": 4.91
+      "cur": 4.94,
+      "prev": 4.85
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
-      "cur": 4.61,
-      "prev": 4.63
+      "cur": 4.69,
+      "prev": 4.61
     },
     {
       "name": "연준 기준금리",
@@ -40,8 +40,8 @@
     {
       "name": "원/달러",
       "unit": "won",
-      "cur": 1342.41,
-      "prev": 1332.44
+      "cur": 1343.12,
+      "prev": 1342.41
     },
     {
       "name": "VIX",
@@ -55,6 +55,36 @@
       "code": "005930",
       "name": "삼성전자",
       "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
+          "dt": "20261201"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014",
+          "dt": "20261201"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010",
+          "dt": "20261201"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007",
+          "dt": "20261201"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
+          "dt": "20261201"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
+          "dt": "20261201"
+        },
         {
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
@@ -222,6 +252,22 @@
           "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000956",
           "dt": "20261130"
+        }
+      ]
+    },
+    {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000041",
+          "dt": "20261201"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001798",
+          "dt": "20261201"
         }
       ]
     }
