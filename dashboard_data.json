@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 20:25 KST",
+  "updated": "2026-12-02 05:20 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,8 +46,8 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 23.81,
-      "prev": 26.8
+      "cur": 21.96,
+      "prev": 23.81
     }
   ],
   "dart": [
@@ -175,141 +175,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
           "dt": "20261201"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001537",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001458",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001437",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001419",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000783",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000500",
-          "dt": "20261130"
-        },
-        {
-          "report": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000285",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000243",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000195",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000128",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000101",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000029",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000003",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000001",
-          "dt": "20261130"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002033",
-          "dt": "20261130"
         }
       ]
     },
@@ -331,11 +196,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000209",
           "dt": "20261201"
-        },
-        {
-          "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000375",
-          "dt": "20261130"
         }
       ]
     },
@@ -352,11 +212,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000140",
           "dt": "20261201"
-        },
-        {
-          "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000714",
-          "dt": "20261130"
         }
       ]
     },
@@ -368,11 +223,6 @@
           "report": "자기주식취득결과보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000247",
           "dt": "20261201"
-        },
-        {
-          "report": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000956",
-          "dt": "20261130"
         }
       ]
     },
