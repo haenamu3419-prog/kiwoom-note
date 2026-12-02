@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-02 05:20 KST",
+  "updated": "2026-12-02 13:14 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.33,
-      "prev": 5.24
+      "cur": 5.31,
+      "prev": 5.33
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 4.94,
-      "prev": 4.85
+      "cur": 4.93,
+      "prev": 4.94
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
-      "cur": 4.69,
-      "prev": 4.61
+      "cur": 4.74,
+      "prev": 4.69
     },
     {
       "name": "연준 기준금리",
       "unit": "pct",
-      "cur": 3.88,
+      "cur": 3.89,
       "prev": 3.88
     },
     {
@@ -71,6 +71,26 @@
       "code": "005930",
       "name": "삼성전자",
       "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059",
+          "dt": "20261202"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050",
+          "dt": "20261202"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003",
+          "dt": "20261202"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441",
+          "dt": "20261202"
+        },
         {
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
