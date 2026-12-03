@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-03 22:13 KST",
+  "updated": "2026-12-04 06:57 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.41,
-      "prev": 5.31
+      "cur": 5.42,
+      "prev": 5.41
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 5.06,
-      "prev": 4.93
+      "cur": 5.07,
+      "prev": 5.06
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
-      "cur": 4.84,
-      "prev": 4.74
+      "cur": 4.86,
+      "prev": 4.84
     },
     {
       "name": "연준 기준금리",
@@ -46,8 +46,8 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 19.26,
-      "prev": 21.96
+      "cur": 18.38,
+      "prev": 19.26
     }
   ],
   "dart": [
@@ -85,36 +85,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
           "dt": "20261203"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000438",
-          "dt": "20261202"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255",
-          "dt": "20261202"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059",
-          "dt": "20261202"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050",
-          "dt": "20261202"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003",
-          "dt": "20261202"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441",
-          "dt": "20261202"
         }
       ]
     },
