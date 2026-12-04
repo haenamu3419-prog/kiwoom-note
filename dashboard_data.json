@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 06:57 KST",
+  "updated": "2026-12-04 12:51 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -71,6 +71,11 @@
       "code": "005930",
       "name": "삼성전자",
       "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+          "dt": "20261204"
+        },
         {
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
