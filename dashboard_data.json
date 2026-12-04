@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 20:24 KST",
+  "updated": "2026-12-05 04:40 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,27 +46,11 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 18.38,
-      "prev": 19.26
+      "cur": 18.46,
+      "prev": 18.38
     }
   ],
   "dart": [
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "items": [
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
-          "dt": "20261203"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
-          "dt": "20261203"
-        }
-      ]
-    },
     {
       "code": "005930",
       "name": "삼성전자",
@@ -80,43 +64,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
           "dt": "20261204"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
-          "dt": "20261203"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
-          "dt": "20261203"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
-          "dt": "20261203"
-        }
-      ]
-    },
-    {
-      "code": "042660",
-      "name": "한화오션",
-      "items": [
-        {
-          "report": "특수관계인과의내부거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000127",
-          "dt": "20261203"
-        }
-      ]
-    },
-    {
-      "code": "278470",
-      "name": "에이피알",
-      "items": [
-        {
-          "report": "주식등의대량보유상황보고서(약식)",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000458",
-          "dt": "20261203"
         }
       ]
     }
