@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-05 04:40 KST",
+  "updated": "2026-12-07 12:58 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
       "cur": 5.42,
-      "prev": 5.41
+      "prev": 5.42
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 5.07,
-      "prev": 5.06
+      "cur": 5.08,
+      "prev": 5.07
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
       "cur": 4.86,
-      "prev": 4.84
+      "prev": 4.86
     },
     {
       "name": "연준 기준금리",
@@ -56,14 +56,9 @@
       "name": "삼성전자",
       "items": [
         {
-          "report": "주식등의대량보유상황보고서(일반)",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
-          "dt": "20261204"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
-          "dt": "20261204"
+          "report": "조회공시요구(풍문또는보도)              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
+          "dt": "20261207"
         }
       ]
     }
