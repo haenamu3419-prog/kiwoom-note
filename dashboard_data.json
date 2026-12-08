@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 22:54 KST",
+  "updated": "2026-12-09 04:25 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,8 +46,8 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 21.67,
-      "prev": 18.46
+      "cur": 23.26,
+      "prev": 21.67
     }
   ],
   "dart": [
@@ -59,43 +59,6 @@
           "report": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
           "dt": "20261208"
-        }
-      ]
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "items": [
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
-          "dt": "20261207"
-        },
-        {
-          "report": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
-          "dt": "20261207"
-        },
-        {
-          "report": "조회공시요구(풍문또는보도)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
-          "dt": "20261207"
-        }
-      ]
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "items": [
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000156",
-          "dt": "20261207"
-        },
-        {
-          "report": "최대주주등소유주식변동신고서              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800384",
-          "dt": "20261207"
         }
       ]
     }
