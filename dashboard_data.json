@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 16:25 KST",
+  "updated": "2026-12-10 00:53 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,8 +46,8 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 23.26,
-      "prev": 21.67
+      "cur": 21.83,
+      "prev": 23.26
     }
   ],
   "dart": [
@@ -56,9 +56,9 @@
       "name": "SK하이닉스",
       "items": [
         {
-          "report": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
-          "dt": "20261208"
+          "report": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
+          "dt": "20261209"
         }
       ]
     },
@@ -66,6 +66,11 @@
       "code": "005930",
       "name": "삼성전자",
       "items": [
+        {
+          "report": "최대주주등소유주식변동신고서              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598",
+          "dt": "20261209"
+        },
         {
           "report": "타법인주식및출자증권취득결정              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
