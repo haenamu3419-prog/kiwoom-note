@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 07:17 KST",
+  "updated": "2026-12-09 16:25 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -59,6 +59,38 @@
           "report": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
           "dt": "20261208"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "items": [
+        {
+          "report": "타법인주식및출자증권취득결정              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+          "dt": "20261209"
+        },
+        {
+          "report": "유상증자결정(종속회사의주요경영사항)              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
+          "dt": "20261209"
+        },
+        {
+          "report": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
+          "dt": "20261209"
+        }
+      ]
+    },
+    {
+      "code": "042660",
+      "name": "한화오션",
+      "items": [
+        {
+          "report": "단일판매ㆍ공급계약체결              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800092",
+          "dt": "20261209"
         }
       ]
     }
