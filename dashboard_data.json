@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 10:23 KST",
+  "updated": "2026-12-10 19:59 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -56,6 +56,11 @@
       "name": "SK하이닉스",
       "items": [
         {
+          "report": "주요사항보고서(자기주식처분결정)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+          "dt": "20261210"
+        },
+        {
           "report": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
           "dt": "20261209"
@@ -94,8 +99,24 @@
       "items": [
         {
           "report": "단일판매ㆍ공급계약체결              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800145",
+          "dt": "20261210"
+        },
+        {
+          "report": "단일판매ㆍ공급계약체결              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800092",
           "dt": "20261209"
+        }
+      ]
+    },
+    {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000769",
+          "dt": "20261210"
         }
       ]
     }
