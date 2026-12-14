@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 13:03 KST",
+  "updated": "2026-12-14 19:23 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -52,18 +52,29 @@
   ],
   "dart": [
     {
-      "code": "329180",
-      "name": "HD현대중공업",
+      "code": "068270",
+      "name": "셀트리온",
       "items": [
         {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000273",
-          "dt": "20261211"
+          "report": "풍문또는보도에대한해명(미확정)              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800501",
+          "dt": "20261214"
         },
         {
+          "report": "투자판단관련주요경영사항              (CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005",
+          "dt": "20261214"
+        }
+      ]
+    },
+    {
+      "code": "080220",
+      "name": "제주반도체",
+      "items": [
+        {
           "report": "주주명부폐쇄기간또는기준일설정              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800330",
-          "dt": "20261211"
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900698",
+          "dt": "20261214"
         }
       ]
     }
