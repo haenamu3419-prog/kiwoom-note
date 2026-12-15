@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-15 03:25 KST",
+  "updated": "2026-12-15 12:26 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.3,
-      "prev": 5.31
+      "cur": 5.26,
+      "prev": 5.3
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 4.93,
-      "prev": 4.92
+      "cur": 4.88,
+      "prev": 4.93
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
-      "cur": 4.78,
+      "cur": 4.74,
       "prev": 4.78
     },
     {
       "name": "연준 기준금리",
       "unit": "pct",
       "cur": 4.14,
-      "prev": 3.89
+      "prev": 4.14
     },
     {
       "name": "WTI 유가",
@@ -40,8 +40,8 @@
     {
       "name": "원/달러",
       "unit": "won",
-      "cur": 1317.46,
-      "prev": 1319.51
+      "cur": 1325.28,
+      "prev": 1330.71
     },
     {
       "name": "VIX",
