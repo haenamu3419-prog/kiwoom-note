@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 22:55 KST",
+  "updated": "2026-12-17 02:52 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,33 +46,11 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 24.61,
-      "prev": 23.25
+      "cur": 25.4,
+      "prev": 24.61
     }
   ],
   "dart": [
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "items": [
-        {
-          "report": "주주명부폐쇄기간또는기준일설정              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
-          "dt": "20261215"
-        }
-      ]
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "items": [
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
-          "dt": "20261215"
-        }
-      ]
-    },
     {
       "code": "009150",
       "name": "삼성전기",
@@ -108,42 +86,6 @@
           "report": "주주명부폐쇄기간또는기준일설정              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082",
           "dt": "20261216"
-        },
-        {
-          "report": "공정거래자율준수프로그램운영현황(안내공시)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801495",
-          "dt": "20261215"
-        }
-      ]
-    },
-    {
-      "code": "278470",
-      "name": "에이피알",
-      "items": [
-        {
-          "report": "주주명부폐쇄기간또는기준일설정              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801358",
-          "dt": "20261215"
-        },
-        {
-          "report": "단기차입금증가결정              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801177",
-          "dt": "20261215"
-        },
-        {
-          "report": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000266",
-          "dt": "20261215"
-        },
-        {
-          "report": "[기재정정]회사합병결정(종속회사의주요경영사항)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801076",
-          "dt": "20261215"
-        },
-        {
-          "report": "[기재정정]주요사항보고서(회사합병결정)",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000234",
-          "dt": "20261215"
         }
       ]
     },
