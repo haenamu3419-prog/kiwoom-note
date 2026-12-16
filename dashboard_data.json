@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 13:58 KST",
+  "updated": "2026-12-16 19:03 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -85,6 +85,22 @@
       ]
     },
     {
+      "code": "032830",
+      "name": "삼성생명",
+      "items": [
+        {
+          "report": "주주명부폐쇄기간또는기준일설정              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801835",
+          "dt": "20261216"
+        },
+        {
+          "report": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801788",
+          "dt": "20261216"
+        }
+      ]
+    },
+    {
       "code": "042660",
       "name": "한화오션",
       "items": [
@@ -135,6 +151,11 @@
       "code": "329180",
       "name": "HD현대중공업",
       "items": [
+        {
+          "report": "영업(잠정)실적(공정공시)              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
+          "dt": "20261216"
+        },
         {
           "report": "[기재정정]단일판매ㆍ공급계약체결              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
