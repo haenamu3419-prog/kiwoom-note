@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 22:44 KST",
+  "updated": "2026-12-19 01:40 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,37 +46,11 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 23.77,
-      "prev": 25.4
+      "cur": 20.38,
+      "prev": 23.77
     }
   ],
   "dart": [
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "items": [
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000584",
-          "dt": "20261217"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000579",
-          "dt": "20261217"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575",
-          "dt": "20261217"
-        },
-        {
-          "report": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
-          "dt": "20261217"
-        }
-      ]
-    },
     {
       "code": "005930",
       "name": "삼성전자",
@@ -112,11 +86,6 @@
           "report": "[기재정정]단일판매ㆍ공급계약체결              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
           "dt": "20261218"
-        },
-        {
-          "report": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
-          "dt": "20261217"
         }
       ]
     }
