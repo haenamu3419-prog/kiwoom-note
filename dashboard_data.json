@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 10:54 KST",
+  "updated": "2026-12-18 18:05 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -78,9 +78,41 @@
       ]
     },
     {
+      "code": "005930",
+      "name": "삼성전자",
+      "items": [
+        {
+          "report": "주식등의대량보유상황보고서(일반)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
+          "dt": "20261218"
+        }
+      ]
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000320",
+          "dt": "20261218"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000316",
+          "dt": "20261218"
+        }
+      ]
+    },
+    {
       "code": "329180",
       "name": "HD현대중공업",
       "items": [
+        {
+          "report": "[기재정정]단일판매ㆍ공급계약체결              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
+          "dt": "20261218"
+        },
         {
           "report": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
