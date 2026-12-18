@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-18 02:09 KST",
+  "updated": "2026-12-18 10:54 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.24,
+      "cur": 5.3,
       "prev": 5.24
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 4.84,
-      "prev": 4.86
+      "cur": 4.9,
+      "prev": 4.84
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
-      "cur": 4.67,
-      "prev": 4.72
+      "cur": 4.71,
+      "prev": 4.67
     },
     {
       "name": "연준 기준금리",
