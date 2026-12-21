@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-19 01:40 KST",
+  "updated": "2026-12-21 10:46 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.3,
-      "prev": 5.24
+      "cur": 5.38,
+      "prev": 5.3
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 4.9,
-      "prev": 4.84
+      "cur": 4.99,
+      "prev": 4.9
     },
     {
       "name": "미국채 2년물",
       "unit": "pct",
-      "cur": 4.71,
-      "prev": 4.67
+      "cur": 4.81,
+      "prev": 4.71
     },
     {
       "name": "연준 기준금리",
@@ -52,40 +52,18 @@
   ],
   "dart": [
     {
-      "code": "005930",
-      "name": "삼성전자",
+      "code": "032830",
+      "name": "삼성생명",
       "items": [
         {
-          "report": "주식등의대량보유상황보고서(일반)",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
-          "dt": "20261218"
-        }
-      ]
-    },
-    {
-      "code": "068270",
-      "name": "셀트리온",
-      "items": [
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000320",
-          "dt": "20261218"
+          "report": "특수관계인과의수익증권거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000019",
+          "dt": "20261221"
         },
         {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000316",
-          "dt": "20261218"
-        }
-      ]
-    },
-    {
-      "code": "329180",
-      "name": "HD현대중공업",
-      "items": [
-        {
-          "report": "[기재정정]단일판매ㆍ공급계약체결              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
-          "dt": "20261218"
+          "report": "특수관계인과의보험거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000017",
+          "dt": "20261221"
         }
       ]
     }
