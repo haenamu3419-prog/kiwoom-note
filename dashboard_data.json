@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 23:44 KST",
+  "updated": "2026-12-24 02:48 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -51,82 +51,6 @@
     }
   ],
   "dart": [
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "items": [
-        {
-          "report": "특수관계인에대한증여",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515",
-          "dt": "20261222"
-        },
-        {
-          "report": "특수관계인에대한부동산임대",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511",
-          "dt": "20261222"
-        },
-        {
-          "report": "특수관계인에대한부동산임대",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래변경",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000475",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000469",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래변경",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000461",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000456",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000452",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000445",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000434",
-          "dt": "20261222"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000415",
-          "dt": "20261222"
-        },
-        {
-          "report": "특수관계인과의내부거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403",
-          "dt": "20261222"
-        }
-      ]
-    },
     {
       "code": "042660",
       "name": "한화오션",
