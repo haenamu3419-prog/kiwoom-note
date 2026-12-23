@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 12:02 KST",
+  "updated": "2026-12-23 18:30 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -124,6 +124,17 @@
           "report": "특수관계인과의내부거래",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000403",
           "dt": "20261222"
+        }
+      ]
+    },
+    {
+      "code": "042660",
+      "name": "한화오션",
+      "items": [
+        {
+          "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519",
+          "dt": "20261223"
         }
       ]
     }
