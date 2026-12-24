@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 11:59 KST",
+  "updated": "2026-12-24 18:47 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -56,6 +56,31 @@
       "name": "SK하이닉스",
       "items": [
         {
+          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
+          "dt": "20261224"
+        },
+        {
+          "report": "특수관계인과의내부거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
+          "dt": "20261224"
+        },
+        {
+          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
+          "dt": "20261224"
+        },
+        {
+          "report": "특수관계인과의내부거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
+          "dt": "20261224"
+        },
+        {
+          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
+          "dt": "20261224"
+        },
+        {
           "report": "투자판단관련주요경영사항              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
           "dt": "20261224"
@@ -70,6 +95,17 @@
           "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519",
           "dt": "20261223"
+        }
+      ]
+    },
+    {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "items": [
+        {
+          "report": "[기재정정]유형자산처분결정              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+          "dt": "20261224"
         }
       ]
     }
