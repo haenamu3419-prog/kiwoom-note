@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 11:37 KST",
+  "updated": "2026-12-28 19:47 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -50,7 +50,35 @@
       "prev": 17.35
     }
   ],
-  "dart": [],
+  "dart": [
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "items": [
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
+          "dt": "20261228"
+        }
+      ]
+    },
+    {
+      "code": "042660",
+      "name": "한화오션",
+      "items": [
+        {
+          "report": "생산중단              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800750",
+          "dt": "20261228"
+        },
+        {
+          "report": "중대재해발생              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800613",
+          "dt": "20261228"
+        }
+      ]
+    }
+  ],
   "kr_holdings": [
     {
       "code": "000660",
