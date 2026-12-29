@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 19:22 KST",
+  "updated": "2026-12-30 00:42 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,8 +46,8 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 14.82,
-      "prev": 15.68
+      "cur": 15.43,
+      "prev": 14.82
     }
   ],
   "dart": [
@@ -59,11 +59,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
           "dt": "20261229"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
-          "dt": "20261228"
         }
       ]
     },
@@ -86,11 +81,6 @@
           "report": "[기재정정]생산중단              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800819",
           "dt": "20261229"
-        },
-        {
-          "report": "중대재해발생              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800613",
-          "dt": "20261228"
         }
       ]
     }
