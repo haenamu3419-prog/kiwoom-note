@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 13:31 KST",
+  "updated": "2026-12-29 19:22 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -68,13 +68,24 @@
       ]
     },
     {
+      "code": "009150",
+      "name": "삼성전기",
+      "items": [
+        {
+          "report": "특수관계인과의보험거래",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000349",
+          "dt": "20261229"
+        }
+      ]
+    },
+    {
       "code": "042660",
       "name": "한화오션",
       "items": [
         {
-          "report": "생산중단              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800750",
-          "dt": "20261228"
+          "report": "[기재정정]생산중단              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800819",
+          "dt": "20261229"
         },
         {
           "report": "중대재해발생              ",
