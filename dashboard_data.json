@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 23:57 KST",
+  "updated": "2026-12-31 03:21 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -28,14 +28,14 @@
     {
       "name": "WTI 유가",
       "unit": "usd",
-      "cur": 86.64,
-      "prev": 84.47
+      "cur": 80.9,
+      "prev": 82.42
     },
     {
       "name": "브렌트유",
       "unit": "usd",
-      "cur": 93.05,
-      "prev": 92.01
+      "cur": 88.09,
+      "prev": 90.11
     },
     {
       "name": "원/달러",
@@ -80,22 +80,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
           "dt": "20261230"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
-          "dt": "20261229"
-        }
-      ]
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "items": [
-        {
-          "report": "특수관계인과의보험거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000349",
-          "dt": "20261229"
         }
       ]
     },
