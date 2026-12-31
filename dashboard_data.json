@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-31 03:21 KST",
+  "updated": "2026-12-31 12:21 KST",
   "macro": [
     {
       "name": "미국채 30년물",
       "unit": "pct",
-      "cur": 5.44,
-      "prev": 5.43
+      "cur": 5.46,
+      "prev": 5.44
     },
     {
       "name": "미국채 10년물",
       "unit": "pct",
-      "cur": 5.04,
+      "cur": 5.07,
       "prev": 5.04
     },
     {
@@ -73,6 +73,11 @@
       "items": [
         {
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
+          "dt": "20261231"
+        },
+        {
+          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
           "dt": "20261230"
         },
@@ -87,6 +92,11 @@
       "code": "032830",
       "name": "삼성생명",
       "items": [
+        {
+          "report": "풍문또는보도에대한해명(미확정)              ",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800068",
+          "dt": "20261231"
+        },
         {
           "report": "동일인등출자계열회사와의상품ㆍ용역거래",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001036",
