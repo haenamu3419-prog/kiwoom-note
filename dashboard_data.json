@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 19:07 KST",
+  "updated": "2027-01-01 00:11 KST",
   "macro": [
     {
       "name": "미국채 30년물",
@@ -46,27 +46,11 @@
     {
       "name": "VIX",
       "unit": "pt",
-      "cur": 15.55,
-      "prev": 15.43
+      "cur": 16.82,
+      "prev": 15.55
     }
   ],
   "dart": [
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "items": [
-        {
-          "report": "유형자산취득결정              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
-          "dt": "20261230"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787",
-          "dt": "20261230"
-        }
-      ]
-    },
     {
       "code": "005930",
       "name": "삼성전자",
@@ -85,16 +69,6 @@
           "report": "임원ㆍ주요주주특정증권등소유상황보고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
           "dt": "20261231"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
-          "dt": "20261230"
-        },
-        {
-          "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
-          "dt": "20261230"
         }
       ]
     },
@@ -106,42 +80,6 @@
           "report": "풍문또는보도에대한해명(미확정)              ",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800068",
           "dt": "20261231"
-        },
-        {
-          "report": "동일인등출자계열회사와의상품ㆍ용역거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001036",
-          "dt": "20261230"
-        },
-        {
-          "report": "특수관계인과의내부거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001028",
-          "dt": "20261230"
-        },
-        {
-          "report": "특수관계인과의수익증권거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001025",
-          "dt": "20261230"
-        },
-        {
-          "report": "특수관계인과의수익증권거래",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001019",
-          "dt": "20261230"
-        },
-        {
-          "report": "특수관계인에대한증여",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001015",
-          "dt": "20261230"
-        }
-      ]
-    },
-    {
-      "code": "042660",
-      "name": "한화오션",
-      "items": [
-        {
-          "report": "[기재정정]생산중단              ",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800162",
-          "dt": "20261230"
         }
       ]
     },
